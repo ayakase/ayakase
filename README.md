@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg" />
-  <img alt="ayakase profile and tech stack" src="./assets/profile-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg" />
+  <img alt="ayakase terminal profile and tech stack" src="./assets/terminal-dark.svg" width="100%" />
 </picture>
 
 <p align="right">
