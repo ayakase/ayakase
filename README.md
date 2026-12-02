@@ -1,5 +1,7 @@
 ### Dang Thai An · `@ayakase` `(￣∀￣)`
 
+Building things across the stack - mostly TypeScript, AI workflows, queues, and whatever keeps production from catching fire.
+
 Contact: [LinkedIn](https://www.linkedin.com/in/thaian1809/) · [anthai180901@gmail.com](mailto:anthai180901@gmail.com)
 
 <picture>
