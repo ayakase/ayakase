@@ -1,0 +1,192 @@
+<svg width="840" height="526" viewBox="0 0 840 526" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="dotGrid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#e5e9f0"/>
+    </pattern>
+  </defs>
+
+  <!-- Hero Terminal Strip -->
+  <rect x="0" y="0" width="840" height="62" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <line x1="16" y1="1" x2="88" y2="1" stroke="#0969da" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <circle cx="22" cy="31" r="5" fill="#ff5f56" opacity="0.85"/>
+  <circle cx="38" cy="31" r="5" fill="#ffbd2e" opacity="0.85"/>
+  <circle cx="54" cy="31" r="5" fill="#27c93f" opacity="0.85"/>
+  <text x="76" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#1a7f37">❯</text>
+  <text x="92" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#1f2328">ayakase</text>
+  <text x="155" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#6e7781">//</text>
+  <text x="176" y="35" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#0969da">cat tech_stack.toml</text>
+  <rect x="325" y="23" width="7" height="15" rx="1" fill="#0969da">
+    <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="644" cy="31" r="3.5" fill="#1a7f37">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="820" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#59636e">FULL-STACK · AI · CLOUD</text>
+
+  <!-- Card 1: Languages -->
+  <rect x="0" y="76" width="348" height="150" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="77" width="346" height="148" rx="11" fill="url(#dotGrid)" opacity="0.55"/>
+  <line x1="16" y1="77" x2="88" y2="77" stroke="#0969da" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <text x="20" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#0969da">LANGUAGES</text>
+  <text x="328" y="104" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#6e7781">05</text>
+  <g>
+    <rect x="20" y="128" width="101.5" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="31.5" cy="141.0" r="3.4" fill="#3178c6"/>
+    <text x="40" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">TypeScript</text>
+    <rect x="129.5" y="128" width="101.5" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="141.0" cy="141.0" r="3.4" fill="#f1e05a"/>
+    <text x="149.5" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">JavaScript</text>
+    <rect x="239.0" y="128" width="73.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="250.5" cy="141.0" r="3.4" fill="#3572A5"/>
+    <text x="259.0" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Python</text>
+    <rect x="20" y="162" width="59.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="31.5" cy="175.0" r="3.4" fill="#cc342d"/>
+    <text x="40" y="179" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Ruby</text>
+    <rect x="87.8" y="162" width="59.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="99.3" cy="175.0" r="3.4" fill="#89e051"/>
+    <text x="107.8" y="179" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Bash</text>
+  </g>
+  <g>
+    <rect x="20" y="202" width="96.6" height="5" rx="2.5" fill="#3178c6" opacity="0.9"/>    <rect x="118.6" y="202" width="65.8" height="5" rx="2.5" fill="#f1e05a" opacity="0.9"/>    <rect x="186.39999999999998" y="202" width="65.8" height="5" rx="2.5" fill="#3572A5" opacity="0.9"/>    <rect x="254.2" y="202" width="35.0" height="5" rx="2.5" fill="#cc342d" opacity="0.9"/>    <rect x="291.2" y="202" width="37.0" height="5" rx="2.5" fill="#89e051" opacity="0.9"/>
+  </g>
+
+  <!-- Card 2: AI & Search -->
+  <rect x="362" y="76" width="478" height="150" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="363" y="77" width="476" height="148" rx="11" fill="url(#dotGrid)" opacity="0.55"/>
+  <line x1="378" y1="77" x2="450" y2="77" stroke="#8250df" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  
+    <g opacity="0.28" stroke="#8250df" stroke-width="1.2" fill="none">
+      <circle cx="782" cy="100" r="2.5" fill="#8250df"/>
+      <circle cx="806" cy="94" r="2.5" fill="#0969da"/>
+      <circle cx="818" cy="110" r="2.5" fill="#8250df"/>
+      <line x1="782" y1="100" x2="806" y2="94"/>
+      <line x1="806" y1="94" x2="818" y2="110"/>
+      <line x1="782" y1="100" x2="818" y2="110" opacity="0.5"/>
+    </g>
+  <text x="382" y="104" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#8250df">AI &amp; SEARCH</text>
+  <text x="382" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">LLM</text>
+  <text x="382" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">VECTOR</text>
+  <g>
+    <rect x="460" y="128" width="103.4" height="26" rx="7" fill="#fbefff" stroke="#e8d5ff" stroke-width="1"/>
+    <text x="470" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">AI Workflows</text>
+    <rect x="571.4" y="128" width="131.2" height="26" rx="7" fill="#fbefff" stroke="#e8d5ff" stroke-width="1"/>
+    <text x="581.4" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">RAG &amp; Evaluation</text>
+    <rect x="460" y="168" width="87.6" height="26" rx="7" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+    <circle cx="471.5" cy="181.0" r="3.4" fill="#0969da"/>
+    <text x="480" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Pinecone</text>
+    <rect x="555.6" y="168" width="73.7" height="26" rx="7" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+    <circle cx="567.1" cy="181.0" r="3.4" fill="#8250df"/>
+    <text x="575.6" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Qdrant</text>
+    <rect x="637.3000000000001" y="168" width="122.4" height="26" rx="7" fill="#ddf4ff" stroke="#b6e3ff" stroke-width="1"/>
+    <circle cx="648.8000000000001" cy="181.0" r="3.4" fill="#9a6700"/>
+    <text x="657.3000000000001" y="185" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Elasticsearch</text>
+  </g>
+
+  <!-- Card 3: Backend, Data & Queues -->
+  <rect x="0" y="240" width="478" height="164" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="241" width="476" height="162" rx="11" fill="url(#dotGrid)" opacity="0.55"/>
+  <line x1="16" y1="241" x2="88" y2="241" stroke="#1a7f37" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <text x="20" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#1a7f37">BACKEND · DATA · QUEUES</text>
+  <text x="20" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">API</text>
+  <text x="20" y="341" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">DATA</text>
+  <text x="20" y="377" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">QUEUE</text>
+  <g>
+    <rect x="86" y="288" width="68.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="96" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Fastify</text>
+    <rect x="161.7" y="288" width="47.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="171.7" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Hono</text>
+    <rect x="216.5" y="288" width="68.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="226.5" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">FastAPI</text>
+    <rect x="292.2" y="288" width="54.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="302.2" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Rails</text>
+    <rect x="354.0" y="288" width="82.6" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="364.0" y="305" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Socket.IO</text>
+    <rect x="86" y="324" width="101.5" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="97.5" cy="337.0" r="3.4" fill="#0284c7"/>
+    <text x="106" y="341" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">PostgreSQL</text>
+    <rect x="194.5" y="324" width="66.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="206.0" cy="337.0" r="3.4" fill="#0969da"/>
+    <text x="214.5" y="341" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">MySQL</text>
+    <rect x="268.3" y="324" width="66.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="279.8" cy="337.0" r="3.4" fill="#ef4444"/>
+    <text x="288.3" y="341" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Redis</text>
+    <rect x="86" y="360" width="87.6" height="26" rx="7" fill="#dafbe1" stroke="#aceebb" stroke-width="1"/>
+    <circle cx="97.5" cy="373.0" r="3.4" fill="#9a6700"/>
+    <text x="106" y="377" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">RabbitMQ</text>
+    <rect x="180.6" y="360" width="73.7" height="26" rx="7" fill="#dafbe1" stroke="#aceebb" stroke-width="1"/>
+    <circle cx="192.1" cy="373.0" r="3.4" fill="#ef4444"/>
+    <text x="200.6" y="377" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">BullMQ</text>
+    <rect x="261.3" y="360" width="80.7" height="26" rx="7" fill="#dafbe1" stroke="#aceebb" stroke-width="1"/>
+    <circle cx="272.8" cy="373.0" r="3.4" fill="#9a6700"/>
+    <text x="281.3" y="377" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">AWS SQS</text>
+  </g>
+
+  <!-- Card 4: Frontend & Canvas -->
+  <rect x="492" y="240" width="348" height="164" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="493" y="241" width="346" height="162" rx="11" fill="url(#dotGrid)" opacity="0.55"/>
+  <line x1="508" y1="241" x2="580" y2="241" stroke="#0284c7" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  
+    <g opacity="0.28" stroke="#0284c7" stroke-width="1.2" fill="none" transform="translate(796, 254)">
+      <polygon points="12,2 22,8 22,20 12,26 2,20 2,8"/>
+      <polyline points="2,8 12,14 22,8"/>
+      <line x1="12" y1="14" x2="12" y2="26"/>
+    </g>
+  <text x="512" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#0284c7">FRONTEND &amp; CANVAS</text>
+  <g>
+    <rect x="512" y="292" width="52.9" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="523.5" cy="305.0" r="3.4" fill="#42b883"/>
+    <text x="532" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Vue</text>
+    <rect x="572.9" y="292" width="66.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="584.4" cy="305.0" r="3.4" fill="#61dafb"/>
+    <text x="592.9" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">React</text>
+    <rect x="647.6999999999999" y="292" width="73.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="659.1999999999999" cy="305.0" r="3.4" fill="#ff3e00"/>
+    <text x="667.6999999999999" y="309" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Svelte</text>
+    <rect x="512" y="327" width="108.5" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="523.5" cy="340.0" r="3.4" fill="#38bdf8"/>
+    <text x="532" y="344" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">TailwindCSS</text>
+    <rect x="628.5" y="327" width="82.6" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="638.5" y="344" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Fabric.js</text>
+    <rect x="719.1" y="327" width="75.6" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="729.1" y="344" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Three.js</text>
+  </g>
+
+  <!-- Card 5: Infra & Observability -->
+  <rect x="0" y="418" width="840" height="108" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="419" width="838" height="106" rx="11" fill="url(#dotGrid)" opacity="0.55"/>
+  <line x1="16" y1="419" x2="88" y2="419" stroke="#9a6700" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+  <text x="20" y="441" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#9a6700">INFRASTRUCTURE &amp; OBSERVABILITY</text>
+  <text x="20" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">CLOUD/OPS</text>
+  <text x="20" y="507" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#6e7781">MONITOR</text>
+  <g>
+    <rect x="116" y="456" width="66.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="127.5" cy="469.0" r="3.4" fill="#9a6700"/>
+    <text x="136" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Linux</text>
+    <rect x="189.8" y="456" width="52.9" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="201.3" cy="469.0" r="3.4" fill="#9a6700"/>
+    <text x="209.8" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">AWS</text>
+    <rect x="249.70000000000002" y="456" width="101.5" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="261.20000000000005" cy="469.0" r="3.4" fill="#f97316"/>
+    <text x="269.70000000000005" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Cloudflare</text>
+    <rect x="358.20000000000005" y="456" width="73.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="369.70000000000005" cy="469.0" r="3.4" fill="#38bdf8"/>
+    <text x="378.20000000000005" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Docker</text>
+    <rect x="438.90000000000003" y="456" width="66.8" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="450.40000000000003" cy="469.0" r="3.4" fill="#1a7f37"/>
+    <text x="458.90000000000003" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Nginx</text>
+    <rect x="512.7" y="456" width="129.3" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <circle cx="524.2" cy="469.0" r="3.4" fill="#0969da"/>
+    <text x="532.7" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">GitHub Actions</text>
+    <rect x="649.0" y="456" width="68.7" height="26" rx="7" fill="#f6f8fa" stroke="#d8dee4" stroke-width="1"/>
+    <text x="659.0" y="473" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Ansible</text>
+    <rect x="116" y="490" width="101.5" height="26" rx="7" fill="#fff8c5" stroke="#fae17d" stroke-width="1"/>
+    <circle cx="127.5" cy="503.0" r="3.4" fill="#ef4444"/>
+    <text x="136" y="507" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Prometheus</text>
+    <rect x="224.5" y="490" width="80.7" height="26" rx="7" fill="#fff8c5" stroke="#fae17d" stroke-width="1"/>
+    <circle cx="236.0" cy="503.0" r="3.4" fill="#f97316"/>
+    <text x="244.5" y="507" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">Grafana</text>
+    <rect x="312.2" y="490" width="101.5" height="26" rx="7" fill="#fff8c5" stroke="#fae17d" stroke-width="1"/>
+    <circle cx="323.7" cy="503.0" r="3.4" fill="#9a6700"/>
+    <text x="332.2" y="507" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="500" fill="#24292f">CloudWatch</text>
+  </g>
+</svg>
