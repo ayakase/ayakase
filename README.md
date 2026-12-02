@@ -1,5 +1,7 @@
 ### Dang Thai An · `@ayakase` `(￣∀￣)`
 
+Contact: [LinkedIn](https://www.linkedin.com/in/thaian1809/) · [anthai180901@gmail.com](mailto:anthai180901@gmail.com)
+
 ```toml
 languages = ["TypeScript", "JavaScript", "Python", "Ruby", "Bash"]
 
@@ -16,8 +18,3 @@ messaging = ["RabbitMQ", "BullMQ", "AWS SQS"]
 cloud_ops = ["Linux", "AWS", "Cloudflare", "Docker", "Nginx", "GitHub Actions", "Ansible"]
 monitor   = ["Prometheus", "Grafana", "CloudWatch"]
 ```
-
-<samp>
-  <a href="https://www.linkedin.com/in/thaian1809/">linkedin</a> ·
-  <a href="mailto:anthai180901@gmail.com">email</a>
-</samp>
